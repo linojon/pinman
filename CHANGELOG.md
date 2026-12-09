@@ -27,6 +27,45 @@
 
 ### Fixed
 
+## [2.0.261209] — Beta · 2026-12-09
+
+This beta makes large recorded Captures easier to browse and compare. Explore opens with
+an initial set of Items, so you can start looking through the comparison right away.
+
+### Explore and Captures
+
+- Tree and Table share the Items you've loaded and the filters you've applied. Switch views
+  without starting over, or choose **Load more items** to continue through the comparison.
+- **Changes only**, Search, and other filters immediately show matches among the loaded Items.
+  Use **Find matching items** to look through the recorded comparison and **Load more matches**
+  to continue. The status strip tells you when the search is complete.
+- In Tree, wide containers show when their child list is partial. Use **Load more children**
+  to continue, or use **Expand all levels** to open a branch progressively. You can pause and
+  resume expansion while keeping the branches you've already opened.
+- When a comparison is slow, **Wait longer** keeps waiting for the same read. You can cancel
+  the wait and keep the results already on screen, or retry a failed load.
+- `pinman explore list --changed` and `pinman capture changes` use the same Changes rule as
+  Explore, including differences and unresolved reads or comparisons. `pinman capture create`
+  also warns when a new Capture completes with partial coverage.
+- The online Explore guides explain what the status counts mean, how to find the rest of the
+  matches, and how recorded coverage affects what a comparison can show.
+
+### Tutorials
+
+- **Basics 1.0.7** now points you to **Tracking from Scratch** as a next step. Install it with
+  `pinman tutorial install tracking` to practice creating tracking rules in a blank tutorial project.
+
+### Fixed
+
+- Explore keeps recorded removals visible when you load more children in a historical comparison.
+- An existing SQLite cell containing `NULL` is correctly recorded as present.
+- Software detection checks for the expected executable when one is specified.
+
+### Status
+
+- Pytest passed 17,280 cases across the full suite and focused follow-up.
+- Vitest passed 1,343 tests.
+
 ## [2.0.261115] — Beta · 2026-11-15
 
 This beta makes Pinman substantially more authorable. Schema authors now have a complete
