@@ -27,6 +27,37 @@
 
 ### Fixed
 
+## [2.0.261226] — Beta · 2026-12-26
+
+This beta makes it easier to refresh a branch in Explore and see which readings are current. It also adds more ways to track matching files and settings when you author a schema.
+
+> **Projects created in beta 261209 or earlier cannot be upgraded. Delete and recreate those projects before using beta 261226.**
+
+### Added
+
+- Schema authors can track all children or match a pattern under supported containers, including file folders, structured tables, and Registry keys. The Schema editor lets you choose a rule and set its order.
+
+### Changed
+
+- Refresh a container in Explore to re-read its tracked or discovered subtree, including collapsed branches. Refresh from the toolbar to re-read the whole Head. Both run as cancellable jobs, and you can keep browsing while they run.
+- Use `pinman capture refresh --item LOCATION` to refresh a subtree from the CLI.
+- When a Refresh is canceled or some reads fail, Explore keeps the last usable readings and shows which parts still need a fresh read. Open rows and loaded pages stay in view.
+- Explore remembers each folder's Show untracked setting and gives clearer messages when values are unavailable or comparisons are unknown.
+- The Profiles list scrolls with its filters and actions in view. Config now offers a way to reset saved views, filters, and layouts.
+- Large schema imports are faster.
+- The bundled Basics 1.0.8 guide has an updated explanation of the Capture choices.
+
+### Fixed
+
+- Profile scripts stay editable and file contents stay readable if the rich editor fails to load.
+- Schema rules keep their scope and order when exported and reimported.
+- Setup handles silent-install license acceptance and upgrades with the tray running more reliably.
+
+### Status
+
+- Pytest passed 17,713 tests.
+- Vitest passed 1,535 tests.
+
 ## [2.0.261209] — Beta · 2026-12-09
 
 This beta makes large recorded Captures easier to browse and compare. Explore opens with
