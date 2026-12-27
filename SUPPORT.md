@@ -10,7 +10,7 @@ Thanks for using Pinman! Here's how to get help.
 
 ## I found a bug
 
-Please **[open an issue](../../issues/new/choose)** and pick the matching template.
+Please **[open an issue](../../issues/new/choose)** and pick the matching template, or email it to <jon@pinmantech.com>.
 
 A good report includes:
 
@@ -19,7 +19,7 @@ A good report includes:
 - **What you did**, what you expected, and what actually happened
 - Steps to reproduce, plus screenshots or error messages if you have them
 
-> **This issue tracker is public.** Anyone on the internet can read what you post. Please leave private or proprietary information out of reports, screenshots, and logs. If a detail matters to the bug but can't be public, omit it from the issue and email it to <jonathan@pinmantech.com>, mentioning the issue number.
+> **This issue tracker is public.** Anyone on the internet can read what you post. Please leave private or proprietary information out of reports, screenshots, and logs. If a detail matters to the bug but can't be public, email the report instead.
 
 ## Pinman 2 beta
 

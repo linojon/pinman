@@ -31,8 +31,6 @@
 
 This beta makes it easier to refresh a branch in Explore and see which readings are current. It also adds more ways to track matching files and settings when you author a schema.
 
-> **Projects created in beta 261209 or earlier cannot be upgraded. Delete and recreate those projects before using beta 261226.**
-
 ### Added
 
 - Schema authors can track all children or match a pattern under supported containers, including file folders, structured tables, and Registry keys. The Schema editor lets you choose a rule and set its order.
